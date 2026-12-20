@@ -68,8 +68,7 @@ def test_compute_score_prefers_cheaper_option_when_budget_priority():
     cheapest = min(laptops, key=lambda p: p["price"])
     top_ids = [p["id"] for p, _ in scored[:5]]
     assert cheapest["id"] in top_ids
-
-
+    
 if __name__ == "__main__":
     import pytest
     pytest.main([__file__, "-v"])
