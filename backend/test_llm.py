@@ -57,26 +57,3 @@ except Exception as e:
 print("\n" + "=" * 60)
 print("LLM TEST FINISHED")
 print("=" * 60)
-
-
-
-
-# print("TEST START")
-
-# from llm_service import parse_preferences
-
-# print("IMPORT OK")
-
-# query = """
-# I need a laptop under 50000.
-# RAM should be 16GB.
-# Battery life matters.
-# """
-
-# print("CALLING LLM")
-
-# prefs = parse_preferences(query)
-
-# print("LLM RETURNED")
-# print(prefs)
-# print("TEST END")
