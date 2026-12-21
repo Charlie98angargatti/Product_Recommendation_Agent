@@ -48,7 +48,7 @@ WEIGHTS = {
     "popularity": 0.15,
 }
 
-
+#This function converts a numerical price into readable Indian currency formatting.
 def format_currency(value) -> str:
     return f"\u20b9{value:,.0f}"
 
